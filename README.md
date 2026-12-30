@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Erdem Yanık, IT System and Network Administrator">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp">
+  <img src="assets/header.webp" width="100%" alt="Erdem YANIK, IT System and Network Administrator">
 </picture>
 
 I've been setting up and running IT infrastructure for 17 years, in Türkiye, Turkmenistan and Iraq. Today I run all IT for a factory in Ankara on my own: about 200 users, more than 20 switches and 20 access points, and 128 IP cameras.
