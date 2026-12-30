@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="a">
+<title id="a">Erdem Yanık, IT System and Network Administrator</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fbfd"/><stop offset="1" stop-color="#dcecf5"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#0f5f7d" opacity=".14"/></pattern>
+</defs>
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.l,.f{fill:none;stroke-width:2;stroke-linejoin:round}
+.l{stroke:#6fa9ba}
+.f{stroke:#067a8c;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:8 112;stroke-dashoffset:8;animation:m 3.3s linear infinite}
+.n{fill:#ffffff;stroke:#067a8c;stroke-width:2.5}
+.t{font-size:15px;fill:#2c5468}
+@keyframes m{to{stroke-dashoffset:-112}}
+@media (prefers-reduced-motion:reduce){.f{animation:none;opacity:0}}
+</style>
+<rect x=".5" y=".5" width="999" height="299" rx="14" fill="url(#g)" stroke="#bcd5e2"/>
+<rect width="1000" height="300" rx="14" fill="url(#p)"/>
+<text x="48" y="140" font-size="62" font-weight="700" fill="#0a2540">Erdem Yanık</text>
+<rect x="50" y="162" width="72" height="4" fill="#067a8c"/>
+<text x="48" y="208" font-size="27" fill="#27485f">IT System &amp; Network Administrator</text>
+<path class="l" d="M590 150H675"/>
+<path class="l" d="M675 150H780"/>
+<path class="l" d="M780 150L870 60H892"/>
+<path class="l" d="M780 150L810 120H892"/>
+<path class="l" d="M780 150L810 180H892"/>
+<path class="l" d="M780 150L870 240H892"/>
+<path class="f" pathLength="100" style="animation-delay:0.00s" d="M590 150H675"/>
+<path class="f" pathLength="100" style="animation-delay:-0.55s" d="M675 150H780"/>
+<path class="f" pathLength="100" style="animation-delay:-1.10s" d="M780 150L870 60H892"/>
+<path class="f" pathLength="100" style="animation-delay:-1.65s" d="M780 150L810 120H892"/>
+<path class="f" pathLength="100" style="animation-delay:-2.20s" d="M780 150L810 180H892"/>
+<path class="f" pathLength="100" style="animation-delay:-2.75s" d="M780 150L870 240H892"/>
+<circle class="n" cx="590" cy="150" r="7"/>
+<circle class="n" cx="675" cy="150" r="9"/>
+<circle class="n" cx="780" cy="150" r="11"/>
+<circle class="n" cx="892" cy="60" r="7"/>
+<circle class="n" cx="892" cy="120" r="7"/>
+<circle class="n" cx="892" cy="180" r="7"/>
+<circle class="n" cx="892" cy="240" r="7"/>
+<text class="t" x="590" y="180" text-anchor="middle">WAN</text>
+<text class="t" x="675" y="182" text-anchor="middle">Firewall</text>
+<text class="t" x="772" y="186" text-anchor="end">Core</text>
+<text class="t" x="906" y="65" text-anchor="start">Servers</text>
+<text class="t" x="906" y="125" text-anchor="start">Backup</text>
+<text class="t" x="906" y="185" text-anchor="start">Wi-Fi</text>
+<text class="t" x="906" y="245" text-anchor="start">CCTV</text>
+</svg>
