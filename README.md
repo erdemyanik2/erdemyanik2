@@ -27,6 +27,11 @@ The code for these is private, so here is what each one does.
 - **Production system for an ESP32 device.** Encrypted firmware flashing, automatic device registration, parts and cost tracking, quality checks and over-the-air updates. *ESP-IDF, ASP.NET Core, React, PostgreSQL*
 - **Industrial weighing application.** Desktop software that works with scale indicators over serial-to-network converters. *C#, SQL Server*
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img src="assets/skyline-light.svg" width="100%" alt="My GitHub contributions over the last year, drawn as a skyline">
+</picture>
+
 <details>
 <summary><b>Türkçe</b></summary>
 <br>
